@@ -1,1 +1,6 @@
 My first Git project
+
+
+I am learning Git step by step.
+This is my first real project.
+I will keep improving every day.
